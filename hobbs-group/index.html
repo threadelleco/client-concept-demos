@@ -4,299 +4,336 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Plumber, Electrician &amp; Renovations Blue Mountains | Hobbs Group (Concept Demo)</title>
-<meta name="claude:search" content="A concept redesign of a Blue Mountains plumbing, electrical and renovation company homepage. It shows a hero with call and quote buttons, a quick quote form, service cards, a renovation process, testimonials, licence placeholders, service areas and showrooms. Similar to a trade business landing page mock-up.">
-<meta name="description" content="Family-owned Blue Mountains plumbers, electricians and renovation specialists since 1982. 24/7 emergency plumbing, bathroom and kitchen renovations, solar. Showrooms in Blaxland and Springwood.">
+<title>Plumbing, Electrical &amp; Renovations Blue Mountains | Hobbs Group (Concept Demo)</title>
+<meta name="claude:search" content="A concept homepage for a Blue Mountains plumbing, electrical and renovation company. Dark illustrated hero with a large rounded headline, glass stats strip, a four-step quote picker, recent work, service cards, a suburb checker and a sticky mobile call bar. Trade business landing page mock-up in gold and deep green.">
+<meta name="description" content="Family-owned Blue Mountains plumbers, electricians and renovation specialists since 1982. Emergency plumbing, bathrooms, kitchens, electrical and solar. Showrooms in Blaxland and Springwood.">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Plumbing, electrical and renovations in the Blue Mountains">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": ["Plumber", "Electrician", "HomeAndConstructionBusiness"],
-  "name": "Hobbs Group",
-  "foundingDate": "1982",
-  "telephone": "+61247390827",
-  "email": "info@hobbsgroup.com.au",
-  "url": "https://www.hobbsgroup.com.au/",
-  "address": {"@type": "PostalAddress", "streetAddress": "1/31 Attunga Road", "addressLocality": "Blaxland", "addressRegion": "NSW", "postalCode": "2774", "addressCountry": "AU"},
-  "areaServed": ["Blue Mountains", "Penrith", "Hawkesbury", "Greater Western Sydney"],
-  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "16:30"}]
+ "@context": "https://schema.org",
+ "@type": [
+  "Plumber",
+  "Electrician",
+  "HomeAndConstructionBusiness"
+ ],
+ "name": "Hobbs Group",
+ "foundingDate": "1982",
+ "telephone": "+61247390827",
+ "email": "info@hobbsgroup.com.au",
+ "url": "https://www.hobbsgroup.com.au/",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "1/31 Attunga Road",
+  "addressLocality": "Blaxland",
+  "addressRegion": "NSW",
+  "postalCode": "2774",
+  "addressCountry": "AU"
+ },
+ "areaServed": [
+  "Blue Mountains",
+  "Penrith",
+  "Hawkesbury"
+ ]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#111;--paper:#faf8f4;--gold:#9a7b3f;--gold-d:#7a5f2c;--line:#e6e0d4;--muted:#5b5b5b;--dark:#0d0d0d;--ok:#1f6f43}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;font-size:16px}
+:root{--a:#e0a83c;--ad:#8a5f12;--on:#14201b;--d:#12201b;--d2:#2a3d35;--bg:#f6f4ee;--ink:#16201c;--mu:#56605b;--ln:#e3ded2;--gold:#e8b100;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip;padding-bottom:70px}
 a{color:inherit}
-.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-.demo{background:#fff3cd;color:#5c4400;font-size:13px;text-align:center;padding:8px 12px;border-bottom:1px solid #f0d98a}
-.ph{background:#fff3cd;border:1px dashed #c9a227;color:#5c4400;padding:1px 6px;border-radius:4px;font-size:.9em;white-space:nowrap}
-header{background:var(--dark);color:#fff;position:sticky;top:0;z-index:20}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
-.logo{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:28px;font-weight:700;text-decoration:none;letter-spacing:.5px}
-.logo small{display:block;font-style:normal;font-family:system-ui,sans-serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#cfc3a8;margin-top:-4px}
-nav ul{display:flex;gap:22px;list-style:none;font-size:14px}
-nav a{text-decoration:none;color:#e9e4da}nav a:hover{color:#fff}
-.hdr-call{background:var(--gold);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:999px;font-size:15px;white-space:nowrap}
-.hero{background:linear-gradient(120deg,rgba(13,13,13,.92),rgba(13,13,13,.7)),repeating-linear-gradient(45deg,#2a2622 0 14px,#24211d 14px 28px);color:#fff;padding:56px 0 64px}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:start}
-.eyebrow{color:#e2c98f;font-weight:600;font-size:14px;letter-spacing:1px;text-transform:uppercase}
-h1{font-size:clamp(30px,4.4vw,48px);line-height:1.1;margin:12px 0 16px;font-weight:800}
-.hero p.lead{font-size:18px;color:#e6e1d8;max-width:560px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 22px}
-.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:10px;font-size:16px;border:2px solid transparent;cursor:pointer}
-.btn-em{background:#c0392b;color:#fff}.btn-em:hover{background:#a93226}
-.btn-gold{background:var(--gold);color:#fff}.btn-gold:hover{background:var(--gold-d)}
-.btn-ghost{border-color:#fff;color:#fff;background:transparent}
-.ticks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:15px;color:#e6e1d8}
-.ticks li::before{content:"\2713";color:#e2c98f;font-weight:800;margin-right:8px}
-.card{background:#fff;color:var(--ink);border-radius:14px;padding:24px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-.card h2{font-size:22px;margin-bottom:4px}
-.card .sub{color:var(--muted);font-size:14px;margin-bottom:14px}
-label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
-input,select,textarea{width:100%;font:inherit;font-size:15px;padding:11px 12px;border:1px solid #cfc8ba;border-radius:8px;background:#fff}
-textarea{min-height:80px;resize:vertical}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.card .btn{width:100%;margin-top:14px;text-align:center}
-.small{font-size:12px;color:var(--muted);margin-top:8px}
-#formMsg{display:none;margin-top:10px;background:#eef7f1;color:var(--ok);padding:10px;border-radius:8px;font-size:14px}
-.trust{background:#fff;border-bottom:1px solid var(--line)}
-.trust .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:18px 20px;text-align:center}
-.trust b{display:block;font-size:20px}.trust span{font-size:13px;color:var(--muted)}
-section{padding:64px 0}
-h2.sec{font-size:clamp(24px,3vw,34px);margin-bottom:8px}
-p.secsub{color:var(--muted);max-width:640px;margin-bottom:30px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.svc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
-.svc .ic{width:44px;height:44px;border-radius:10px;background:#f3ecdd;display:grid;place-items:center;font-size:22px;margin-bottom:12px}
-.svc h3{font-size:19px;margin-bottom:6px}.svc p{color:var(--muted);font-size:15px;flex:1}
-.svc a{margin-top:14px;font-weight:700;color:var(--gold-d);text-decoration:none}
-.em{background:#c0392b;color:#fff;padding:26px 0}
-.em .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.em h2{font-size:24px}.em p{opacity:.9}
-.em .btn{background:#fff;color:#c0392b}
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;position:relative}
-.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--dark);color:#fff;font-weight:800;margin-bottom:10px}
-.step h3{font-size:17px;margin-bottom:4px}.step p{font-size:14px;color:var(--muted)}
-.alt{background:#f2eee6}
-.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.quote{background:#fff;border-radius:14px;padding:22px;border:1px solid var(--line)}
-.quote p{font-size:15px}.quote cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:14px}
-.quote .stars{color:#c9a227;letter-spacing:2px}
-.creds{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
-.cred{background:#fff;border:1px dashed #c9a227;border-radius:12px;padding:16px;font-size:14px}
-.cred b{display:block;margin-bottom:4px}
-.proj{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.pcard{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
-.pimg{aspect-ratio:4/3;background:linear-gradient(135deg,#d9d2c4,#bfb6a5);display:grid;place-items:center;color:#5c5649;font-size:14px;text-align:center;padding:10px}
-.pcard div.t{padding:16px}.pcard h3{font-size:17px}.pcard p{font-size:14px;color:var(--muted)}
-.areas{display:grid;grid-template-columns:1.2fr .8fr;gap:30px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px}
-.show{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:14px}
-.show h3{font-size:17px}.show p{font-size:14px;color:var(--muted)}
-.green{display:flex;gap:20px;align-items:center;background:#eaf2ea;border-radius:14px;padding:22px;margin-top:26px}
-.green b{color:#1f5130}
-footer{background:var(--dark);color:#cfc8ba;padding:44px 0 90px;font-size:14px}
-footer .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-footer h4{color:#fff;margin-bottom:10px;font-size:15px}
-footer ul{list-style:none}footer li{margin:5px 0}footer a{text-decoration:none}
-.callbar{display:none}
-@media (max-width:900px){
- nav{display:none}
- .hero .wrap,.areas{grid-template-columns:1fr}
- .grid3,.proof,.proj{grid-template-columns:1fr 1fr}
- .steps,.creds{grid-template-columns:1fr 1fr}
- .trust .wrap{grid-template-columns:repeat(3,1fr)}
- footer .wrap{grid-template-columns:1fr 1fr}
+h1,h2,h3,.logo,.stats b{font-family:Nunito,"Arial Rounded MT Bold",system-ui,sans-serif;font-weight:900;letter-spacing:-.02em;line-height:1.05}
+:focus-visible{outline:3px solid var(--a);outline-offset:3px;border-radius:6px}
+.w{max-width:1200px;margin:0 auto;padding:0 20px}
+.demo{background:#fff3cd;color:#5c4400;font-size:13px;text-align:center;padding:8px 12px}
+.ph{background:#fff3cd;color:#5c4400;border:1px dashed #c9a227;border-radius:5px;padding:0 6px;font-size:.88em;font-weight:600;font-family:Figtree,system-ui,sans-serif;letter-spacing:0;white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 10px 0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font:700 17px Figtree,system-ui,sans-serif}
+.pill.p{background:var(--a);color:var(--on)}
+.pill.p:hover{filter:brightness(1.07)}
+.pill .ar{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--on);color:var(--a)}
+.pill.o{border-color:currentColor;padding:0 22px;color:#fff;background:transparent}
+.pill.o svg{color:var(--a)}
+.top{position:sticky;top:10px;z-index:40;margin:10px auto 0;max-width:1200px;padding:0 12px}
+.bar{display:flex;align-items:center;gap:16px;padding:10px 10px 10px 22px;border-radius:999px;background:color-mix(in srgb,var(--d) 72%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff;border:1px solid rgba(255,255,255,.14)}
+.logo{font-size:22px;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo em{font-style:normal;color:var(--a)}
+.bar nav{display:none;gap:22px;font-weight:600;font-size:15px}
+.bar nav a{text-decoration:none;opacity:.88}
+.bar nav a:hover{opacity:1;color:var(--a)}
+.bar .call{display:none;align-items:center;gap:8px;font-weight:700;text-decoration:none;white-space:nowrap}
+.bar .call svg{color:var(--a)}
+.bar .pill{min-height:44px;font-size:15px;padding-left:18px}
+.bar .pill .ar{width:28px;height:28px}
+.hero{position:relative;margin-top:-74px;padding:130px 0 0;color:#fff;background:var(--d);overflow:hidden;isolation:isolate}
+.art{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,color-mix(in srgb,var(--d) 92%,transparent) 0%,color-mix(in srgb,var(--d) 60%,transparent) 55%,transparent 100%)}
+.hero h1{font-size:clamp(42px,8.4vw,92px);max-width:13ch;margin:0 0 22px}
+.hero h1 .rot{display:inline-block;color:#fff;transition:opacity .35s,transform .35s}
+.hero h1 .rot.out{opacity:0;transform:translateY(.25em)}
+.hero h1 .pl{color:var(--a);position:relative;white-space:nowrap}
+.hero h1 .pl svg{position:absolute;left:0;right:0;bottom:-.16em;width:100%;height:.28em}
+.hero .lead{font-size:clamp(18px,2.2vw,21px);max-width:34ch;color:rgba(255,255,255,.88);margin-bottom:28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:56px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;border-radius:24px 24px 0 0;overflow:hidden;background:rgba(255,255,255,.14);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.18);border-bottom:0}
+.stats div{padding:18px 20px;background:color-mix(in srgb,var(--d) 55%,transparent)}
+.stats b{display:block;font-size:clamp(24px,3.4vw,36px);color:#fff}
+.stats span{font-size:14px;color:rgba(255,255,255,.78)}
+.stats div:last-child:nth-child(odd){grid-column:1/-1}
+fieldset{border:0;min-width:0}legend{padding:0}
+section{padding:72px 0}
+h2{font-size:clamp(32px,5vw,52px);margin-bottom:12px;max-width:18ch}
+.sub{color:var(--mu);max-width:58ch;margin-bottom:30px}
+.qwrap{background:var(--d);color:#fff;padding:56px 0 64px}
+.q{display:grid;gap:32px}
+.q .sub{color:rgba(255,255,255,.78)}
+.cb{display:flex;gap:14px;align-items:center;margin-top:18px;font-weight:600}
+.cb .av{width:56px;height:56px;border-radius:50%;background:var(--a);color:var(--on);display:grid;place-items:center;font:900 22px Nunito,sans-serif;flex:none}
+form{background:#fff;color:var(--ink);border-radius:26px;padding:26px}
+.prog{display:flex;justify-content:space-between;font-size:14px;font-weight:700;color:var(--mu);margin-bottom:8px}
+.track{height:8px;border-radius:9px;background:var(--ln);overflow:hidden;margin-bottom:22px}
+.track i{display:block;height:100%;width:25%;background:var(--a);border-radius:9px;transition:width .3s}
+.step{display:none}
+.step.on{display:block}
+.step h3{font-size:26px;margin-bottom:6px}
+.step p.h{color:var(--mu);font-size:15px;margin-bottom:16px}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:flex;align-items:center;gap:10px;min-height:56px;padding:10px 14px;border:2px solid var(--ln);border-radius:16px;font-weight:700;cursor:pointer;line-height:1.25}
+.chip span:before{content:"+";flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--bg);color:var(--ad);font-weight:900}
+.chip input:checked+span{border-color:var(--a);background:color-mix(in srgb,var(--a) 12%,#fff)}
+.chip input:checked+span:before{content:"✓";background:var(--a);color:var(--on)}
+.chip input:focus-visible+span{outline:3px solid var(--a);outline-offset:2px}
+.radios{display:grid;gap:10px;margin-top:14px}
+label.f{display:block;font-weight:700;font-size:15px;margin:14px 0 6px}
+input[type=text],input[type=tel],textarea{width:100%;font:inherit;font-size:16px;padding:14px 16px;border:2px solid var(--ln);border-radius:14px;background:#fff}
+input[type=file]{font-size:15px}
+textarea{min-height:96px;resize:vertical}
+.nav{display:flex;gap:10px;justify-content:space-between;margin-top:22px}
+.nav .back{background:none;border:0;font:700 16px Figtree,sans-serif;color:var(--mu);cursor:pointer;min-height:48px;padding:0 6px}
+.nav .pill{margin-left:auto}
+.err{color:#a1281a;font-weight:600;font-size:14px;margin-top:10px;min-height:1em}
+.fine{font-size:13px;color:var(--mu);margin-top:12px}
+.done{display:none;background:#eaf6ee;color:#1f5c37;border-radius:14px;padding:16px;font-weight:600}
+.grid3{display:grid;gap:18px}
+.job .shot{aspect-ratio:4/3;border-radius:22px;background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--d2) 80%,#fff) 0 16px,color-mix(in srgb,var(--d2) 72%,#fff) 16px 32px);display:grid;place-items:center}
+.job figcaption{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:12px 4px 0;flex-wrap:wrap}
+.job b{font-size:18px}
+.band{background:var(--a);color:var(--on);transform:rotate(-2deg);margin:12px -20px;padding:16px 0;overflow:hidden;white-space:nowrap;font:900 clamp(22px,3vw,32px) Nunito,sans-serif}
+.band div{display:inline-block;animation:mq 38s linear infinite;padding-left:20px}
+.band i{font-style:normal;opacity:.55;margin:0 14px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.svc{background:#fff;border:1px solid var(--ln);border-radius:22px;padding:24px;display:flex;flex-direction:column}
+.svc h3{font-size:24px;margin-bottom:8px}
+.svc p{color:var(--mu);font-size:16px}
+.svc .price{margin-top:12px;font-size:14px}
+.svc .link{margin-top:auto;padding-top:14px;font-weight:700;color:var(--ad);text-decoration-thickness:2px;text-underline-offset:4px}
+.urgent{margin-top:22px;border-radius:26px;background:var(--d);color:#fff;padding:28px;display:grid;gap:18px;align-items:center}
+.urgent h3{font-size:30px}
+.urgent p{color:rgba(255,255,255,.82)}
+.alt{background:#fff}
+.rev{border:1px solid var(--ln);border-radius:22px;padding:22px;background:var(--bg)}
+.rh{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.g{width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid var(--ln);display:grid;place-items:center;font:900 15px Nunito,sans-serif;color:#4285f4}
+.rev p{margin-bottom:10px}
+.rev small{color:var(--mu)}
+.glink{display:inline-block;margin-top:22px;font-weight:700}
+.area{display:grid;gap:28px}
+.check{background:var(--d);color:#fff;border-radius:26px;padding:26px}
+.check h3{font-size:26px;margin-bottom:12px}
+.check .row{display:flex;gap:10px;flex-wrap:wrap}
+.check input{flex:1 1 200px;border-color:transparent}
+.check .pill{min-height:54px}
+#ares{margin-top:14px;font-weight:600;min-height:1.6em}
+.areas{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.areas li{border:2px solid var(--ln);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px;background:#fff}
+.steps{list-style:none;counter-reset:s;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;gap:4px 14px;align-items:start}
+.steps li:before{content:counter(s);grid-row:span 2;width:48px;height:48px;border-radius:50%;background:var(--a);color:var(--on);display:grid;place-items:center;font:900 20px Nunito,sans-serif}
+.steps b{font-size:19px}
+.steps span{color:var(--mu)}
+details{border-bottom:2px solid var(--ln);padding:16px 0}
+summary{font-weight:700;font-size:18px;cursor:pointer}
+details p{color:var(--mu);margin-top:8px}
+.fin{background:var(--a);color:var(--on);text-align:center;padding:80px 0}
+.fin h2{margin:0 auto 14px}
+.fin p{max-width:46ch;margin:0 auto 26px;font-size:19px}
+.fin .ctas{justify-content:center;margin:0}
+.fin .pill.p{background:var(--d);color:#fff}
+.fin .pill.p .ar{background:var(--a);color:var(--on)}
+.fin .pill.o{color:var(--on)}
+.fin .pill.o svg{color:var(--on)}
+footer{background:var(--d);color:rgba(255,255,255,.78);font-size:15px;padding:46px 0 30px}
+footer .w{display:grid;gap:24px}
+footer h4{color:#fff;font:900 18px Nunito,sans-serif;margin-bottom:8px}
+footer a{color:#fff}
+.legal{font-size:13px;opacity:.7;border-top:1px solid rgba(255,255,255,.14);padding-top:18px}
+.mbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-radius:999px;background:color-mix(in srgb,var(--d) 85%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:999px;font-weight:700;text-decoration:none}
+.mbar .c{background:var(--a);color:var(--on)}
+.mbar .k{color:#fff;border:2px solid rgba(255,255,255,.4)}
+@media(min-width:760px){
+ .stats{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .stats div:last-child:nth-child(odd){grid-column:auto}
+ .grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .q{grid-template-columns:.9fr 1.1fr;align-items:start}
+ .area{grid-template-columns:1fr 1fr;align-items:start}
+ .urgent{grid-template-columns:1fr auto}
+ .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .steps li{grid-template-columns:1fr}
+ .steps li:before{grid-row:auto}
+ footer .w{grid-template-columns:2fr 1fr 1fr 1fr}
+ .legal{grid-column:1/-1}
 }
-@media (max-width:600px){
- .hdr-call{display:none}
- .grid3,.proof,.proj,.steps,.creds,.row2,.ticks{grid-template-columns:1fr}
- .trust .wrap{grid-template-columns:1fr 1fr}
- .hero{padding:36px 0 44px}
- section{padding:46px 0}
- footer .wrap{grid-template-columns:1fr}
- .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:30;box-shadow:0 -4px 14px rgba(0,0,0,.2)}
- .callbar a{text-align:center;padding:15px 8px;font-weight:800;text-decoration:none;color:#fff;font-size:15px}
- .callbar .c1{background:#c0392b}.callbar .c2{background:var(--gold)}
+@media(min-width:980px){
+ body{padding-bottom:0}
+ .mbar{display:none}
+ .bar nav,.bar .call{display:flex}
 }
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.band div{animation:none}.hero h1 .rot,.track i{transition:none}}
 </style>
 </head>
 <body>
-
-<div class="demo">Concept demo prepared for Hobbs Group. Not the official website. Highlighted items are placeholders to confirm. The form does not send anything.</div>
-
-<header>
- <div class="wrap">
-  <a class="logo" href="#top">Hobbs<small>Blue Mountains &middot; Est. 1982</small></a>
-  <nav aria-label="Main"><ul>
-   <li><a href="#services">Services</a></li>
-   <li><a href="#renovations">Renovations</a></li>
-   <li><a href="#projects">Projects</a></li>
-   <li><a href="#reviews">Reviews</a></li>
-   <li><a href="#areas">Areas &amp; Showrooms</a></li>
-  </ul></nav>
-  <a class="hdr-call" href="tel:+61247390827">Call (02) 4739 0827</a>
- </div>
-</header>
+<div class="demo">Concept demo, not the official website. Prepared for Hobbs Group. Highlighted items are placeholders to confirm. The form does not send anything.</div>
+<div class="top"><div class="bar">
+ <a class="logo" href="#top">Hobbs<em>.</em></a>
+ <nav aria-label="Main"><a href="#work">Recent work</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a></nav>
+ <a class="call" href="tel:+61247390827"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>(02) 4739 0827</a>
+ <a class="pill p" href="#quote">Free quote<span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+</div></div>
 
 <main id="top">
 <section class="hero" aria-labelledby="h1">
- <div class="wrap">
+ <svg class="art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12201b"/><stop offset=".7" stop-color="#2a3d35"/><stop offset="1" stop-color="#e0a83c" stop-opacity=".55"/></linearGradient>
+<radialGradient id="sun" cx=".78" cy=".62" r=".35"><stop offset="0" stop-color="#e0a83c" stop-opacity=".7"/><stop offset="1" stop-color="#e0a83c" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="900" fill="url(#sky)"/><rect width="1600" height="900" fill="url(#sun)"/><path d="M0 560 L180 430 L330 520 L520 360 L700 500 L880 400 L1060 520 L1250 380 L1420 480 L1600 420 V900 H0Z" fill="#2a3d35" opacity=".9"/>
+<path d="M0 640 L240 540 L420 610 L640 520 L860 620 L1080 540 L1320 630 L1600 560 V900 H0Z" fill="#12201b" opacity=".95"/>
+<g fill="#12201b"><path d="M980 600 L1150 480 L1320 600 V760 H980Z"/><rect x="1040" y="640" width="60" height="120" fill="#e0a83c" opacity=".85"/><rect x="1180" y="630" width="90" height="60" fill="#e0a83c" opacity=".6"/></g>
+<path d="M960 606 L1150 470 L1340 606" fill="none" stroke="#e0a83c" stroke-width="10" stroke-linejoin="round"/></svg>
+ <div class="w">
+  <h1 id="h1">Your local team for <span class="rot" id="rot">plumbing</span> in <span class="pl">the Blue Mountains<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 50 4, 120 4, 197 11" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></span>.</h1>
+  <p class="lead">Family owned since 1982. Plumbers, electricians and renovation designers under one roof, from Lithgow to Penrith.</p>
+  <div class="ctas">
+   <a class="pill p" href="#quote">Get a free quote<span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+   <a class="pill o" href="tel:+61247390827"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>(02) 4739 0827</a>
+  </div>
+  <div class="stats" aria-label="At a glance"><div><b>40+</b><span>years, est. 1982</span></div><div><b><span class="ph">&#9733; 0.0</span></b><span>Google rating</span></div><div><b><span class="ph">000</span></b><span>Google reviews</span></div><div><b>2</b><span>showrooms</span></div><div><b>Insured</b><span>qualified trades</span></div></div>
+ </div>
+</section>
+
+<section class="qwrap" id="quote" aria-labelledby="q-h">
+ <div class="w q">
   <div>
-   <div class="eyebrow">Family owned in the Blue Mountains since 1982</div>
-   <h1 id="h1">Blue Mountains plumbers, electricians and renovation specialists</h1>
-   <p class="lead">One local team for emergency plumbing, electrical and solar, and complete bathroom, kitchen and home renovations. Serving the Blue Mountains, Penrith and the Hawkesbury.</p>
-   <div class="ctas">
-    <a class="btn btn-em" href="tel:+61247390827">Plumbing emergency? Call now</a>
-    <a class="btn btn-gold" href="#quote">Get a free quote</a>
-    <a class="btn btn-ghost" href="#renovations">Book a design consult</a>
-   </div>
-   <ul class="ticks">
-    <li>Over 40 years in business</li>
-    <li>Fully insured, qualified tradespeople</li>
-    <li>Level 2 accredited electricians</li>
-    <li>Showrooms in Blaxland &amp; Springwood</li>
-   </ul>
+   <h2 id="q-h">Get a quote in under a minute.</h2>
+   <p class="sub">Four quick steps. Free, no obligation.</p>
+   <div class="cb"><span class="av" aria-hidden="true">t</span><span>The Hobbs team calls you back within <span class="ph">time to confirm</span>.</span></div>
   </div>
-  <div class="card" id="quote">
-   <h2>Get a free, no-obligation quote</h2>
-   <p class="sub">Tell us what you need. We reply within 24 hours.</p>
-   <form id="qform" novalidate>
-    <label for="svc">What do you need?</label>
-    <select id="svc" required>
-     <option value="">Choose a service</option>
-     <option>Emergency plumbing</option><option>General plumbing / hot water / drains</option>
-     <option>Bathroom renovation</option><option>Kitchen or laundry renovation</option>
-     <option>Home renovation</option><option>Electrical</option>
-     <option>Solar, batteries or EV charger</option>
-    </select>
-    <div class="row2">
-     <div><label for="nm">Name</label><input id="nm" autocomplete="name" required></div>
-     <div><label for="ph">Phone</label><input id="ph" type="tel" autocomplete="tel" required></div>
-    </div>
-    <label for="sb">Suburb</label><input id="sb" autocomplete="address-level2" required>
-    <label for="ms">Details (optional)</label><textarea id="ms"></textarea>
-    <button class="btn btn-gold" type="submit">Request my quote</button>
-    <p class="small">For burst pipes or no hot water, call <a href="tel:+61247390827">(02) 4739 0827</a>. <span class="ph">Confirm after-hours number</span></p>
-    <p id="formMsg" role="status">Demo only: in the live site this would send the enquiry to the Hobbs team.</p>
-   </form>
-  </div>
+  <form id="qf" novalidate>
+   <div class="prog"><span id="pl">Step 1 of 4</span><span id="pn">What you need</span></div>
+   <div class="track" aria-hidden="true"><i id="pb"></i></div>
+   <fieldset class="step on" data-n="What you need"><legend><h3>What can we help with?</h3></legend><p class="h">Pick as many as you like.</p><div class="chips"><label class="chip"><input type="checkbox" id="s0" name="service" value="Emergency plumbing"><span>Emergency plumbing</span></label><label class="chip"><input type="checkbox" id="s1" name="service" value="Hot water"><span>Hot water</span></label><label class="chip"><input type="checkbox" id="s2" name="service" value="Blocked drains"><span>Blocked drains</span></label><label class="chip"><input type="checkbox" id="s3" name="service" value="Bathroom renovation"><span>Bathroom renovation</span></label><label class="chip"><input type="checkbox" id="s4" name="service" value="Kitchen or laundry"><span>Kitchen or laundry</span></label><label class="chip"><input type="checkbox" id="s5" name="service" value="Home renovation"><span>Home renovation</span></label><label class="chip"><input type="checkbox" id="s6" name="service" value="Electrical"><span>Electrical</span></label><label class="chip"><input type="checkbox" id="s7" name="service" value="Solar or battery"><span>Solar or battery</span></label></div></fieldset>
+   <fieldset class="step" data-n="Where and when"><legend><h3>Where is the job?</h3></legend><label class="f" for="sub">Suburb</label><input type="text" id="sub" name="suburb" placeholder="e.g. Springwood" autocomplete="address-level2">
+    <div class="radios chips"><label class="chip"><input type="radio" id="w1" name="when" value="Urgent"><span>Urgent, it's leaking or broken</span></label><label class="chip"><input type="radio" id="w2" name="when" value="Soon"><span>In the next few weeks</span></label><label class="chip"><input type="radio" id="w3" name="when" value="Planning"><span>Just planning ahead</span></label></div></fieldset>
+   <fieldset class="step" data-n="The details"><legend><h3>Tell us a bit more</h3></legend><p class="h">Optional, but it helps with an accurate quote.</p><label class="f" for="msg">Details</label><textarea id="msg" name="details" placeholder="What's happening, rough size of the job, any timing"></textarea><label class="f" for="pic">Add a photo</label><input type="file" id="pic" name="photo" accept="image/*"></fieldset>
+   <fieldset class="step" data-n="Your details"><legend><h3>Where do we call you?</h3></legend><label class="f" for="nm">Name</label><input type="text" id="nm" name="name" autocomplete="name"><label class="f" for="ph">Phone</label><input type="tel" id="ph" name="phone" autocomplete="tel"></fieldset>
+   <p class="err" id="err" role="alert"></p>
+   <div class="nav" id="qnav"><button class="back" type="button" id="bk" hidden>Back</button><button class="pill p" type="submit" id="nx">Next<span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></div>
+   <div class="done" id="done" role="status">Demo only: nothing was sent. On the live site this would reach the Hobbs team straight away.</div>
+   <p class="fine">Prefer to talk? Call <a href="tel:+61247390827">(02) 4739 0827</a>.</p>
+  </form>
  </div>
 </section>
 
-<div class="trust" aria-label="Why Hobbs">
- <div class="wrap">
-  <div><b>40+ years</b><span>Est. 1982</span></div>
-  <div><b>Family owned</b><span>&amp; locally operated</span></div>
-  <div><b><span class="ph">Rating</span></b><span><span class="ph">Google rating &amp; review count</span></span></div>
-  <div><b>2 showrooms</b><span>Blaxland &amp; Springwood</span></div>
-  <div><b>Carbon offset</b><span>Greenfleet partner</span></div>
- </div>
-</div>
-
-<section id="services" aria-labelledby="svc-h">
- <div class="wrap">
-  <h2 class="sec" id="svc-h">What we do</h2>
-  <p class="secsub">Six services under one roof, so your plumbing, electrical and building trades are coordinated by one team.</p>
-  <div class="grid3">
-   <article class="svc"><div class="ic" aria-hidden="true">&#128703;</div><h3>Plumbing &amp; gas</h3><p>Hot water, blocked drains and CCTV inspections, sewer and stormwater, gas fitting, roofing and gutters, and 24/7 emergency repairs.</p><a href="#quote">Book a plumber &rarr;</a></article>
-   <article class="svc"><div class="ic" aria-hidden="true">&#128704;</div><h3>Bathroom renovations</h3><p>Design, waterproofing, tiling and fit-out, managed from first consultation to the finished bathroom.</p><a href="#renovations">See our process &rarr;</a></article>
-   <article class="svc"><div class="ic" aria-hidden="true">&#127859;</div><h3>Kitchens &amp; laundries</h3><p>Kitchens and laundries designed around how your family lives, from cabinetry to stone benchtops and splashbacks.</p><a href="#renovations">Book a design consult &rarr;</a></article>
-   <article class="svc"><div class="ic" aria-hidden="true">&#127968;</div><h3>Home renovations</h3><p>Whole-home renovations project managed start to finish, with our in-house design team.</p><a href="#projects">View projects &rarr;</a></article>
-   <article class="svc"><div class="ic" aria-hidden="true">&#9889;</div><h3>Electrical</h3><p>Residential and commercial electrical work by Level 2 accredited electricians.</p><a href="#quote">Get a quote &rarr;</a></article>
-   <article class="svc"><div class="ic" aria-hidden="true">&#9728;&#65039;</div><h3>Solar &amp; green energy</h3><p>Solar panels, home batteries, EV chargers, solar and heat pump hot water, and rainwater systems.</p><a href="#quote">Get a solar quote &rarr;</a></article>
-  </div>
+<section id="work" aria-labelledby="w-h">
+ <div class="w">
+  <h2 id="w-h">Recent work.</h2>
+  <p class="sub">Each project would show photos, scope and timeframe.</p>
+  <div class="grid3"><figure class="job"><div class="shot"><span class="ph">Job photo</span></div><figcaption><b>Showhome</b><span class="ph">Blaxland</span></figcaption></figure><figure class="job"><div class="shot"><span class="ph">Job photo</span></div><figcaption><b>Bathroom</b><span class="ph">Warrimoo</span></figcaption></figure><figure class="job"><div class="shot"><span class="ph">Job photo</span></div><figcaption><b>Kitchen</b><span class="ph">Springwood</span></figcaption></figure></div>
  </div>
 </section>
 
-<div class="em">
- <div class="wrap">
-  <div><h2>Burst pipe, blocked drain or no hot water?</h2><p>Our plumbers are on call 24 hours for emergencies across the Blue Mountains.</p></div>
-  <a class="btn" href="tel:+61247390827">Call (02) 4739 0827</a>
- </div>
-</div>
+<div class="band" aria-hidden="true"><div>Plumbing <i>✦</i> Bathrooms <i>✦</i> Kitchens <i>✦</i> Electrical <i>✦</i> Solar <i>✦</i> Since 1982 <i>✦</i> Plumbing <i>✦</i> Bathrooms <i>✦</i> Kitchens <i>✦</i> Electrical <i>✦</i> Solar <i>✦</i> Since 1982 <i>✦</i> Plumbing <i>✦</i> Bathrooms <i>✦</i> Kitchens <i>✦</i> Electrical <i>✦</i> Solar <i>✦</i> Since 1982 <i>✦</i> Plumbing <i>✦</i> Bathrooms <i>✦</i> Kitchens <i>✦</i> Electrical <i>✦</i> Solar <i>✦</i> Since 1982 <i>✦</i></div></div>
 
-<section id="renovations" class="alt" aria-labelledby="ren-h">
- <div class="wrap">
-  <h2 class="sec" id="ren-h">How a Hobbs renovation works</h2>
-  <p class="secsub">Clear steps and one project manager from design to handover.</p>
-  <div class="steps">
-   <div class="step"><h3>Free consultation</h3><p>Meet our designers at a showroom or in your home.</p></div>
-   <div class="step"><h3>Design &amp; quote</h3><p>Layouts, selections and a detailed written quote. <span class="ph">Typical timeframe</span></p></div>
-   <div class="step"><h3>Build</h3><p>Our own plumbers, electricians and trades, coordinated by your project manager.</p></div>
-   <div class="step"><h3>Handover</h3><p>Final walk-through and care guide. <span class="ph">Warranty terms</span></p></div>
-  </div>
-  <p style="margin-top:24px"><a class="btn btn-gold" href="#quote">Book a free design consult</a></p>
+<section id="services" aria-labelledby="s-h">
+ <div class="w">
+  <h2 id="s-h">Six trades. One team.</h2>
+  <p class="sub">Your plumbing, electrical and building work, coordinated by one local company.</p>
+  <div class="grid3"><article class="svc"><h3>Plumbing &amp; gas</h3><p>Hot water, blocked drains, CCTV drain checks, sewer, stormwater and gas fitting.</p><p class="price">Price guide <span class="ph">to confirm</span></p><a class="link" href="#quote">Get a quote</a></article><article class="svc"><h3>Bathrooms</h3><p>Design, waterproofing, tiling and fit-out, managed from consult to handover.</p><p class="price">Price guide <span class="ph">to confirm</span></p><a class="link" href="#quote">Get a quote</a></article><article class="svc"><h3>Kitchens &amp; laundries</h3><p>Designed around how your family lives, from cabinetry to benchtops.</p><p class="price">Price guide <span class="ph">to confirm</span></p><a class="link" href="#quote">Get a quote</a></article><article class="svc"><h3>Home renovations</h3><p>Whole-home renovations, project managed with our in-house designers.</p><p class="price">Price guide <span class="ph">to confirm</span></p><a class="link" href="#quote">Get a quote</a></article><article class="svc"><h3>Electrical</h3><p>Residential and commercial work by Level 2 accredited electricians.</p><p class="price">Price guide <span class="ph">to confirm</span></p><a class="link" href="#quote">Get a quote</a></article><article class="svc"><h3>Solar &amp; green energy</h3><p>Solar panels, home batteries, EV chargers and heat pump hot water.</p><p class="price">Price guide <span class="ph">to confirm</span></p><a class="link" href="#quote">Get a quote</a></article></div>
+  <div class="urgent"><div><h3>Burst pipe or no hot water?</h3><p>Plumbers on call 24 hours across the Blue Mountains. <span class="ph">after-hours number to confirm</span></p></div><a class="pill p" href="tel:+61247390827">Call (02) 4739 0827<span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
  </div>
 </section>
 
-<section id="projects" aria-labelledby="proj-h">
- <div class="wrap">
-  <h2 class="sec" id="proj-h">Recent projects</h2>
-  <p class="secsub">Each project page would show scope, timeframe, before and after photos and the client's own words.</p>
-  <div class="proj">
-   <article class="pcard"><div class="pimg">Project photo<br>(Blaxland showhome)</div><div class="t"><h3>Blaxland showhome</h3><p><span class="ph">Scope &middot; timeframe &middot; client quote</span></p></div></article>
-   <article class="pcard"><div class="pimg">Project photo<br>(Warrimoo bathroom)</div><div class="t"><h3>Warrimoo bathroom</h3><p><span class="ph">Scope &middot; timeframe &middot; client quote</span></p></div></article>
-   <article class="pcard"><div class="pimg">Project photo<br>(Springwood kitchen)</div><div class="t"><h3>Springwood kitchen</h3><p><span class="ph">Scope &middot; timeframe &middot; client quote</span></p></div></article>
-  </div>
+<section class="alt" id="reviews" aria-labelledby="r-h">
+ <div class="w">
+  <h2 id="r-h">What locals say.</h2>
+  <p class="sub">Reviews would come straight from Hobbs Group's Google listing, with dates.</p>
+  <div class="grid3"><article class="rev"><div class="rh"><span class="g" aria-hidden="true">G</span><span class="stars"><span class="ph">Star rating</span></span></div><p><span class="ph">Real Google review, added with permission</span></p><small><span class="ph">Name, suburb, job type</span></small></article><article class="rev"><div class="rh"><span class="g" aria-hidden="true">G</span><span class="stars"><span class="ph">Star rating</span></span></div><p><span class="ph">Real Google review, added with permission</span></p><small><span class="ph">Name, suburb, job type</span></small></article><article class="rev"><div class="rh"><span class="g" aria-hidden="true">G</span><span class="stars"><span class="ph">Star rating</span></span></div><p><span class="ph">Real Google review, added with permission</span></p><small><span class="ph">Name, suburb, job type</span></small></article></div>
+  <p class="glink"><span class="ph">Link to Google reviews</span></p>
  </div>
 </section>
 
-<section id="reviews" class="alt" aria-labelledby="rev-h">
- <div class="wrap">
-  <h2 class="sec" id="rev-h">What our customers say</h2>
-  <p class="secsub">Real customer reviews would go here, with their source and date. <span class="ph">Link to Google reviews</span></p>
-  <div class="proof">
-   <blockquote class="quote"><p><span class="ph">Customer review to add, with permission</span></p><cite><span class="ph">Name &middot; service</span></cite></blockquote>
-   <blockquote class="quote"><p><span class="ph">Customer review to add, with permission</span></p><cite><span class="ph">Name &middot; service</span></cite></blockquote>
-   <blockquote class="quote"><p><span class="ph">Customer review to add, with permission</span></p><cite><span class="ph">Name &middot; service</span></cite></blockquote>
-  </div>
-  <div class="creds" aria-label="Licences and credentials">
-   <div class="cred"><b>NSW contractor licence</b><span class="ph">Licence no.</span></div>
-   <div class="cred"><b>Electrical licence</b><span class="ph">Licence no.</span></div>
-   <div class="cred"><b>ABN</b><span class="ph">ABN</span></div>
-   <div class="cred"><b>Insurance</b><span class="ph">Public liability cover</span></div>
-  </div>
- </div>
-</section>
-
-<section id="areas" aria-labelledby="area-h">
- <div class="wrap areas">
+<section id="areas" aria-labelledby="a-h">
+ <div class="w area">
   <div>
-   <h2 class="sec" id="area-h">Areas we service</h2>
-   <p class="secsub">From Lithgow to Penrith and up to the Hawkesbury. Not on the list? Call us.</p>
-   <div class="chips">
-    <span>Lithgow</span><span>Little Hartley</span><span>Blackheath</span><span>Katoomba</span><span>Leura</span><span>Wentworth Falls</span><span>Springwood</span><span>Winmalee</span><span>Blaxland</span><span>Glenbrook</span><span>Lapstone</span><span>Emu Plains</span><span>Penrith</span><span>Glenmore Park</span><span>Yarramundi</span><span>Richmond</span><span>Windsor</span>
-   </div>
-   <div class="green"><div><b>Hobbs Green Initiative.</b> All Hobbs vehicles and offices have been carbon offset with Greenfleet since December 2022.</div></div>
+   <h2 id="a-h">Do we come to you?</h2>
+   <p class="sub">From Lithgow to Penrith and up to the Hawkesbury.</p>
+   <ul class="areas"><li>Lithgow</li><li>Blackheath</li><li>Katoomba</li><li>Leura</li><li>Wentworth Falls</li><li>Springwood</li><li>Winmalee</li><li>Blaxland</li><li>Glenbrook</li><li>Emu Plains</li><li>Penrith</li><li>Glenmore Park</li><li>Richmond</li><li>Windsor</li></ul>
   </div>
-  <div>
-   <div class="show"><h3>Blaxland office &amp; showroom</h3><p>1/31 Attunga Road, Blaxland NSW 2774<br>Mon&ndash;Fri 9am&ndash;4.30pm &middot; Showroom by appointment<br><a href="tel:+61247390827">(02) 4739 0827</a></p></div>
-   <div class="show"><h3>Springwood showroom</h3><p>21 Ferguson Road, Springwood NSW 2777<br>Mon&ndash;Sat 9am&ndash;4.30pm &middot; Sunday closed<br><a href="tel:+61247517370">(02) 4751 7370</a></p></div>
-   <a class="btn btn-gold" href="#quote" style="width:100%;text-align:center">Book a showroom visit</a>
+  <div class="check">
+   <h3>Check your suburb</h3>
+   <div class="row"><label for="ac" class="sr" style="position:absolute;left:-9999px">Your suburb</label><input type="text" id="ac" placeholder="e.g. Springwood"><button class="pill p" type="button" id="ab">Check<span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></div>
+   <p id="ares" aria-live="polite"></p>
   </div>
+ </div>
+</section>
+
+<section class="alt" aria-labelledby="h-h">
+ <div class="w">
+  <h2 id="h-h">How it works.</h2>
+  <p class="sub">No pressure, no surprises.</p>
+  <ol class="steps"><li><b>Free consult</b><span>Meet our designers at a showroom or at home.</span></li><li><b>Design and quote</b><span>Layouts, selections and a written quote.</span></li><li><b>Build and handover</b><span>Our own trades, one project manager, a final walk-through.</span></li></ol>
+ </div>
+</section>
+
+<section aria-labelledby="f-h">
+ <div class="w" style="max-width:860px">
+  <h2 id="f-h">Good questions.</h2>
+  <details><summary>Do you handle emergencies?</summary><p>Yes, our plumbers are on call 24 hours for emergencies. Call (02) 4739 0827.</p></details><details><summary>Can I visit a showroom?</summary><p>Yes, in Blaxland or Springwood. Showroom visits are by appointment.</p></details><details><summary>Are you licensed?</summary><p>Yes. NSW contractor licence <span class="ph">number to confirm</span>, electrical licence <span class="ph">number to confirm</span>.</p></details><details><summary>Is there a warranty?</summary><p><span class="ph">Warranty terms to confirm</span></p></details>
+ </div>
+</section>
+
+<section class="fin" aria-labelledby="fn-h">
+ <div class="w">
+  <h2 id="fn-h">Let's get it sorted.</h2>
+  <p>Call the Hobbs team or send a quick request, and we'll take it from there.</p>
+  <div class="ctas"><a class="pill p" href="#quote">Get my free quote<span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M4 8h8M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="pill o" href="tel:+61247390827"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>(02) 4739 0827</a></div>
  </div>
 </section>
 </main>
 
-<footer>
- <div class="wrap">
-  <div><h4>Hobbs Group</h4><p>Family-owned Blue Mountains plumbing, electrical and renovation company, est. 1982.</p><p style="margin-top:8px"><span class="ph">ABN</span> <span class="ph">Licence nos.</span></p></div>
-  <div><h4>Services</h4><ul><li><a href="#services">Plumbing &amp; gas</a></li><li><a href="#services">Bathrooms</a></li><li><a href="#services">Kitchens &amp; laundries</a></li><li><a href="#services">Electrical &amp; solar</a></li></ul></div>
-  <div><h4>Company</h4><ul><li><a href="#projects">Projects</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#areas">Showrooms</a></li><li>Careers</li></ul></div>
-  <div><h4>Contact</h4><ul><li><a href="tel:+61247390827">(02) 4739 0827</a></li><li><a href="mailto:info@hobbsgroup.com.au">info@hobbsgroup.com.au</a></li><li>1/31 Attunga Road, Blaxland NSW 2774</li></ul></div>
- </div>
- <div class="wrap" style="display:block;margin-top:26px;font-size:12px;color:#8f887b">&copy; 2026 Hobbs Group &middot; Concept demo, not the official website.</div>
-</footer>
+<footer><div class="w"><div><h4>Hobbs Group</h4>Family-owned plumbing, electrical and renovations, est. 1982.<br>ABN <span class="ph">to confirm</span></div><div><h4>Blaxland</h4>1/31 Attunga Road, Blaxland NSW 2774<br>Mon to Fri, 9am to 4.30pm</div><div><h4>Springwood</h4>21 Ferguson Road, Springwood NSW 2777<br>(02) 4751 7370</div><div><h4>Contact</h4><a href="tel:+61247390827">(02) 4739 0827</a><br><a href="mailto:info@hobbsgroup.com.au">info@hobbsgroup.com.au</a></div><div class="legal">&copy; 2026 Hobbs Group &middot; Concept demo, not the official website.</div></div></footer>
 
-<div class="callbar" aria-label="Quick contact">
- <a class="c1" href="tel:+61247390827">Call now</a>
- <a class="c2" href="#quote">Free quote</a>
-</div>
+<div class="mbar" aria-label="Quick contact"><a class="c" href="tel:+61247390827"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>Call Hobbs</a><a class="k" href="#quote">Free quote</a></div>
 
 <script>
-document.getElementById('qform').addEventListener('submit',function(e){e.preventDefault();document.getElementById('formMsg').style.display='block';});
+{
+const words=["plumbing", "bathrooms", "kitchens", "electrical", "solar"],rot=document.getElementById('rot'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let wi=0;
+if(!still)setInterval(()=>{rot.classList.add('out');setTimeout(()=>{wi=(wi+1)%words.length;rot.textContent=words[wi];rot.classList.remove('out')},350)},2600);
+const f=document.getElementById('qf'),steps=[...f.querySelectorAll('.step')],nx=document.getElementById('nx'),bk=document.getElementById('bk'),err=document.getElementById('err');
+let s=0;
+const show=()=>{steps.forEach((x,i)=>x.classList.toggle('on',i===s));document.getElementById('pl').textContent='Step '+(s+1)+' of 4';document.getElementById('pn').textContent=steps[s].dataset.n;document.getElementById('pb').style.width=((s+1)*25)+'%';bk.hidden=s===0;nx.firstChild.textContent=s===3?'Send my request':'Next';err.textContent=''};
+const ok=()=>{if(s===0&&!f.querySelector('[name=service]:checked'))return 'Pick at least one service.';if(s===1&&!document.getElementById('sub').value.trim())return 'Add your suburb so we know where the job is.';if(s===3&&(!document.getElementById('nm').value.trim()||!document.getElementById('ph').value.trim()))return 'Add your name and phone number so we can call you.';return ''};
+bk.addEventListener('click',()=>{s=Math.max(0,s-1);show()});
+f.addEventListener('submit',e=>{e.preventDefault();const m=ok();if(m){err.textContent=m;return}if(s<3){s++;show();steps[s].querySelector('input,textarea')?.focus();return}document.getElementById('qnav').style.display='none';steps.forEach(x=>x.classList.remove('on'));document.getElementById('done').style.display='block';f.reset()});
+const known=["lithgow", "blackheath", "katoomba", "leura", "wentworth falls", "springwood", "winmalee", "blaxland", "glenbrook", "emu plains", "penrith", "glenmore park", "richmond", "windsor"],ac=document.getElementById('ac'),ares=document.getElementById('ares');
+const chk=()=>{const v=ac.value.trim();if(!v){ares.textContent='Type your suburb first.';return}ares.textContent=known.includes(v.toLowerCase())?'Yes, Hobbs works in '+v+'. Get a free quote above.':'Not on our list yet. Call (02) 4739 0827 to check '+v+'.'};
+document.getElementById('ab').addEventListener('click',chk);
+ac.addEventListener('keydown',e=>{if(e.key==='Enter')chk()});
+}
 </script>
+
 </body>
 </html>
